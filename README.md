@@ -84,3 +84,12 @@ are recorded so the rest of the sweep can continue. Use `--d-models`,
 `--input-dims`, `--batch-sizes`, `--training-steps`, or `--inference-runs` to
 override the defaults. Generated models, plots, measurements, and diagnostic
 output are ignored by Git.
+
+
+full grid:
+
+```
+
+
+.\.venv\Scripts\python.exe -m scripts.benchmark_transformer_grid --output-dir .\results
+```
